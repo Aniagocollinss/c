@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   GLOBAL STYLES
+============================================================ */
+
+html {
+  scroll-behavior: smooth;
+  background: #ffffff;
+}
+
+body {
+  @apply bg-canvas dark:bg-canvas font-sans antialiased;
+  background-color: #ffffff;
+}
+
+.dark body {
+  background-color: #171614;
+}
+
+#root {
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.dark #root {
+  background-color: #171614;
+}
+
+/* ============================================================
+   SCROLLBAR
+============================================================ */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: theme('colors.border.DEFAULT');
+  border-radius: 4px;
+}
+
+/* ============================================================
+   SKILL BAR
+============================================================ */
+
+.skill-bar {
+  transition: width 0.8s ease;
+}
+
+/* ============================================================
+   PORTFOLIO CURTAIN
+   The velvet drape is painted on a canvas by <VelvetCurtain />
+   (VelvetCurtain.tsx + curtainRenderer.ts). Light / dark colours
+   are chosen there from the `.dark` class, so nothing else is
+   needed here except the stage it hangs in.
+============================================================ */
+
+.velvet-curtain {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  pointer-events: none;
+  overflow: hidden;
+  contain: layout paint size;
+  opacity: 0.25;
+}
+
+.velvet-curtain__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
