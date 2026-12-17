@@ -6,7 +6,6 @@ import type { CollisionEnterPayload, RapierRigidBody } from '@react-three/rapier
 import { Environment, Html, Lightformer } from '@react-three/drei';
 import * as THREE from 'three';
 import { createPortal } from 'react-dom';
-import CV from './CV.pdf';
 import type { ErrorInfo, ReactNode } from 'react';
 import {
   ArrowRight, ArrowUp, ChevronDown, ChevronUp, Download,
