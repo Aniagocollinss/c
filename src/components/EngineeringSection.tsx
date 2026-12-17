@@ -6,6 +6,7 @@ import type { CollisionEnterPayload, RapierRigidBody } from '@react-three/rapier
 import { Environment, Html, Lightformer } from '@react-three/drei';
 import * as THREE from 'three';
 import { createPortal } from 'react-dom';
+import CV from './CV.pdf';
 import type { ErrorInfo, ReactNode } from 'react';
 import {
   ArrowRight, ArrowUp, ChevronDown, ChevronUp, Download,
@@ -942,7 +943,7 @@ const CutTool: React.FC<{ onLog?: (l: string) => void }> = ({ onLog }) => {
       {/* ── WORKSPACE: inputs left, plan right, each scrolls on its own ── */}
       <div className="eng-cut-panes mt-4 grid gap-5 lg:grid-cols-[minmax(0,368px)_minmax(0,1fr)]">
         {/* ─────────── INPUTS ─────────── */}
-        <div ref={inputsRef} className="eng-cut-pane eng-scroll scroll-mt-24 space-y-5 rounded-xl bg-white/45 p-3 dark:bg-neutral-950/45">
+        <div ref={inputsRef} className="eng-cut-pane eng-scroll scroll-mt-24 space-y-5 rounded-xl bg-white/55 p-3 dark:bg-neutral-950/45">
           {/* 1 · section */}
           <Step n={1} title="Section">
             <div className="grid grid-cols-3 gap-1.5">
